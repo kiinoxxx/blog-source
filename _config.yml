@@ -1,0 +1,74 @@
+# Hexo Configuration
+title: 青衿小筑
+subtitle: 用故事温暖时光
+description: 一些写过的故事，关于青春、少年和那些说不出口的心事。
+author: kino
+language: zh-CN
+timezone: Asia/Shanghai
+
+url: http://localhost:8080
+root: /
+permalink: :year/:month/:day/:title/
+permalink_defaults:
+
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+new_post_name: :title.md
+default_layout: post
+titlecase: false
+external_link:
+  enable: true
+  field: site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: false
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+default_category: uncategorized
+category_map:
+tag_map:
+
+meta_generator: true
+
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+updated_option: mtime
+
+search:
+  path: search.xml
+  field: post
+  format: html
+  limit: 10000
+
+per_page: 10
+pagination_dir: page
+
+theme: landscape
+
+# Deploy to GitHub Pages
+deploy:
+  type: git
+  repo: https://github.com/kiinoxxx/kiinoxxx.github.io.git
+  branch: main
+  message: Site updated {{ now('YYYY-MM-DD HH:mm:ss') }}
